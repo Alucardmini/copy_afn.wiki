@@ -4,7 +4,7 @@ Welcome to the copy_afn wiki!
 url_session处理队列 并行。
 url_session完成group 单例
 AFURLSessionManagerTaskDelegate 注册了一堆countofbytes通知。
-### ## # NSURLSessionTaskDelegate
+# NSURLSessionTaskDelegate
 
 - (void)URLSession:(__unused NSURLSession *)session task:(NSURLSessionTask *)task didCompleteWithError:(NSError *)error
   失败后在主队列开辟异步线程发送通知，传入userInfo
